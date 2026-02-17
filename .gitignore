@@ -1,0 +1,38 @@
+# Swift Package Manager
+.build/
+*.xcodeproj
+xcuserdata/
+.swiftpm/
+
+# macOS
+.DS_Store
+*.app
+
+# Xcode
+DerivedData/
+*.xcarchive
+
+# Build outputs
+AnimaEngine.app/
+
+# User data and logs
+AnimaEngine.log
+
+# Test artifacts
+*.profraw
+*.profdata
+
+# Generated animations (exclude from repo)
+Sources/AnimaEngine/Resources/Animations/*.mov
+Sources/AnimaEngine/Resources/Animations/*.mp4
+!Sources/AnimaEngine/Resources/Animations/default_particles.mov
+
+# User preferences
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
